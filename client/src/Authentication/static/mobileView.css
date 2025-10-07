@@ -1,0 +1,43 @@
+@media screen and (max-width: 789px){
+    .registration>.reg-display{
+        display: none;
+
+    }
+    .registration>div>.details>h1{
+        text-align: center;
+        font-size: 30px;
+    }
+    .registration>div>.details>span{
+        font-size: 13px;
+    }
+    .login-form-section{
+        height: 67vh;
+        width: 330px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .registration{
+        margin-left: auto;
+        margin-right: auto;
+        height: fit-content;
+        justify-content: center;
+        align-items: center;
+        
+        
+    }
+    .login-form-section>form div>input{
+        width: 300px;
+    }
+
+    form>div>button,
+    form>button{
+    width: 250px;
+}
+.login-form-section>form div>label,
+.registration>div>.form-section>form .section>div label{
+    font-size: 13px;
+}   .form-section>form>span,
+    .login-form-section>form>div>span{
+        font-size: 13px;
+    }
+}

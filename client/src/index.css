@@ -1,0 +1,293 @@
+
+body, html {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(0deg, rgba(173, 188, 232, 0.95) 0%, rgba(255, 252, 248, 0.99) 60%);
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: transparent;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(5px);
+}
+
+
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo {
+    width: 50px;
+    margin-right: 10px;
+}
+
+.logo-container h4 {
+    font-size: 20px;
+    color: #008AFE;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 20px;
+    border-radius: 5px;
+}
+
+.nav-links div>a,
+.nav-links a {
+    text-decoration: none;
+    color: #008AFE;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.3s ease-in-out;
+    height: fit-content;
+    animation: slidin 0.5s ease-in-out;
+
+}
+
+.isActive{
+    transition: 0.5s;
+    background-color: #c5dcf0;
+    
+}
+
+.chat-room-drop-down{
+    display: flex;
+    border-radius: 5px;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.chat-room-drop-down>div{
+    margin-top: 5px;
+    padding: 10px;
+    background-color: #c5dcf0;
+    border-radius: 5px;
+    position: fixed;
+    top: 65px;
+    min-height: 60px;
+    display: flex;
+    font-weight: bold;
+    flex-direction: column;
+    color: #008AFE;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    animation: slidin 0.5s ease-in-out;
+    
+}
+@keyframes slidin {
+    from{
+        transform: translateY(100%);
+    }
+
+    
+}
+
+.chat-room-drop-down>div div{
+    margin: 10px;
+    width: 100%;
+    text-align: center;
+    align-self: center;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.chat-room-drop-down>div div:hover{
+    transition: 0.5s;
+    background-color: #89bbe8;
+}
+.nav-link a>span{
+    align-self: center;
+}
+
+.nav-links a:hover {
+    background-color: #89bbe8;
+    color: white;
+}
+
+/* Hamburger Menu (Hidden by Default) */
+.hamburger {
+    display: none;
+    cursor: pointer;
+    color: #008AFE;
+}
+
+
+
+/* Style for the container to center the message */
+.message-container {
+    position: fixed;
+    top: 20px; /* Adjust as needed */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000; /* Ensures the message is on top of other components */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    pointer-events: none; /* Prevent interaction with the message */
+  }
+  
+  .message {
+    min-height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bolder;
+    background-color: #008AFE;
+    color:#f5efef;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    animation: fadeInOut 5s forwards;
+
+    pointer-events: all; /* Allow interaction with the message (like clicking on it) */
+  }
+  
+  /* Fade-in and fade-out animation */
+  @keyframes fadeInOut {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px); /* Start from above */
+    }
+    20% {
+        opacity: 1;
+        transform: translateY(0); /* Center it with full opacity */
+    }
+    80% {
+        opacity: 1;
+        transform: translateY(0); /* Hold the message visible for the majority of the time */
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(20px); /* Fade out and move slightly down */
+    }
+  }
+
+
+  /* Tooltip container */
+.tooltip {
+    position: relative;
+    display: inline-block;
+  }
+  
+  /* Tooltip text */
+  .tooltip .tooltiptext {
+    visibility: hidden;
+    background-color: #008AFE;
+    color: #fff;
+    text-align: center;
+    padding: 5px 0;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    width: 120px;
+    bottom: 100%;
+    left: 50%;
+    margin-left: -60px;
+    margin-bottom: 10px;
+  }
+  
+  /* Show the tooltip text when you mouse over the tooltip container */
+  .tooltip:hover .tooltiptext {
+    visibility: visible;
+  }
+.createRoom-popup{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 50; 
+}
+.create-room-model{
+    background-color: #fff;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    min-height: 250px;
+    min-width: 300px;
+    border-radius: 5px;
+    animation: popup 0.2s ease-in-out;
+}
+.create-heading{
+    margin-bottom: 10px;
+}
+.create-heading>div{
+    width: 100%;
+    color: #008AFE;
+    font-size: 14px;
+    text-align: center;
+}
+.create-heading> h1>.cancelOp{
+    position: relative;
+    top: -30px;
+    left: 50px;
+}
+.create-heading>h1{
+    font-weight: lighter;
+    color: #008AFE;
+    text-align: center;
+}
+.create-room-model>.input{
+    display: flex;
+    flex-direction: column;
+
+}
+.create-room-model>.input select,
+.create-room-model>.input input{
+    margin: 10px;
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid #008AFE;
+    background-color: aliceblue;
+    text-align: center;
+    align-self: center;
+    font-size: 15px;
+}
+.create-room-model button{
+    width: 150px;
+    background-color: #008AFE;
+    border-radius: 5px;
+    border: none;
+    height: 30px;
+    color: #f5efef;
+    font-size: 16px;
+    font-weight: bold;
+    align-self: center;
+    margin-top: 10px;
+
+}
+.create-room-model button:hover{
+    transition: 0.5s;
+    color: #008AFE;
+    background-color: #f5efef;
+    border: 1px solid  #008AFE;
+}

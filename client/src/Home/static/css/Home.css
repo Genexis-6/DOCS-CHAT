@@ -1,0 +1,153 @@
+.home{
+    height: 85vh;
+
+}
+
+.all-home-op{
+    padding: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    width: 75%;
+    min-width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    height: 5vh;
+}
+.home-tab-op{
+   
+    display: flex;
+}
+.home-tab-op div{
+    margin: 10px;
+    align-self: center;
+}
+.home-tab-op>.select input[type="checkbox"]{
+    transform: scale(1.7);
+    margin-right: 5px;
+    
+}
+.select{
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-radius: 5px;
+    height: 30px;
+
+}
+.select:active,
+.select:hover{
+    transition: 0.5s;
+    background-color: #89bbe8;
+
+}
+.search-document>input{
+    width: 250px;
+    height: 40px;
+    border: 1px solid #89bbe8;
+    border-radius: 5px;
+    background-color: aliceblue;
+    padding-left: 10px;
+    font-size: 15px;
+
+}
+
+.all-select-options{
+    background-color: #f1f1f1;
+    border-radius: 5px;
+    min-width: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: fixed;
+    padding: 5px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    animation: popup 0.2s ease-in-out;
+}
+@keyframes popup {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.all-select-options div{
+    
+    width: 100%;
+    padding: 7px;
+    text-align: center;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.all-select-options div:hover{
+    transition: 0.4s;
+    background-color: #89bbe8;
+    color: #f1f1f1;
+}
+
+.home hr{
+    width: 75%;
+}
+
+
+
+
+.display-documents {
+    height: 70vh;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #008AFE #f1f1f1;
+  
+}
+
+
+.display-documents::-webkit-scrollbar {
+    width: 8px; 
+    height: 30px; 
+}
+
+.display-documents::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+    border-radius: 4px;
+}
+
+.display-documents::-webkit-scrollbar-thumb {
+    background: #008AFE; 
+    border-radius: 4px;
+}
+
+.card-list{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #008AFE;
+    margin: 10px;
+    width: 200px;
+    height: fit-content;
+    border-radius: 5px;
+
+}
+.card:hover{
+    transition: 0.4s;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+.card-img>div>img{
+    width: 200px;
+}
+.card>.card-discription{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}

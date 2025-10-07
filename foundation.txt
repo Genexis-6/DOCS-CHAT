@@ -1,0 +1,26 @@
+milestone:
+*login and registration
+
+section 1: "home"
+1: user can view all created document
+2: user can delete document
+
+section 2: "chatroom"
+1: user can view all created room
+2: user can create chatroom "private or pubilc", for other user to join and the creator is reguarded as the admin of the room
+    a: admin can lock room
+    b: admin can delete room
+    c: admin can remove members
+3: users can join any room appart from the once that requires password "private room"
+
+section 3: "create document"
+1: user can create document
+2: update document
+3: share document link.
+    a: specify the control/role over document:
+        * viewer, *editor, *contributor"comment"
+
+
+section 4: "collab"
+1: multiple user can work on a paritcular document
+2: creator of the document can specify role for other members

@@ -1,0 +1,95 @@
+@media screen and (max-width:400px) {
+    .home{
+        margin-left: 0px;
+        height: fit-content;
+        
+    }
+    .search-document>input{
+        width: 100px;
+        height: 30px;
+    }
+    .home-tab-op>.select input[type="checkbox"]{
+        transform: scale(1.3);
+    }
+    
+    .display-documents{
+        width: 300px;
+        justify-content: center;
+        margin-left: auto;
+        margin-right: auto;
+        height: 67vh;
+        
+        
+    }
+    .card-list{
+        
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+    .card{
+        width: 120px;
+    }
+    .card-img>div{
+        display: flex;
+        flex-direction: column;
+    }
+    .card-img>div>img{
+        width: 100px;
+        align-self: center;
+    }
+}
+
+@media  (min-width:401px) and (max-width: 500px) {
+    .home{
+        margin-left: 0px;
+        height: 83vh;
+    }
+
+
+    .search-document>input{
+        width: 150px;
+        height: 35px;
+        font-size: 15px;
+    }
+    .display-documents{
+     
+        width: 390px;
+        justify-content: center;
+        margin-left: auto;
+        margin-right: auto;
+        height: 75vh;
+        
+    }
+    .card-list{
+       
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+    .card{
+        width: 150px;
+    }
+    .card-img>div>img{
+        width: 150px;
+    }
+}
+/* @media screen and (max-width:600px) {
+    .home{
+        margin-left: 0px;
+        height: 80vh;
+        
+
+    }
+    .display-documents{
+        height: 65vh;
+        
+    }
+    
+} */
